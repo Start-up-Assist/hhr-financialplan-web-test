@@ -1,0 +1,794 @@
+{
+ "stand": "Release 1.8",
+ "gruppen": [
+  {
+   "titel": {
+    "de": "Loslegen",
+    "en": "Getting started"
+   },
+   "themen": [
+    {
+     "key": "musterplan",
+     "slug": "sample-plan",
+     "kurz": {
+      "de": "Ohne eigene Zahlen sehen, was die App kann",
+      "en": "See what the app can do without your own figures"
+     },
+     "video": true,
+     "de": {
+      "titel": "Musterplan ausprobieren",
+      "meta": [
+       "**Wo:** Startseite „Meine Pläne“",
+       "**Dauer:** ca. 5 Minuten",
+       "**Du brauchst:** nichts"
+      ],
+      "ziel": "Du lädst einen fertig ausgefüllten Beispielplan und siehst, was die App aus Zahlen macht, bevor du deine eigenen einträgst.",
+      "schritte": [
+       "Tippe auf der Startseite **„Meine Pläne“** auf **„Musterdaten zum Ausprobieren laden“**.",
+       "Öffne den neuen Plan **„Hanseatic Consulting GmbH (Muster)“** mit einem Tipp.",
+       "Sieh dir den **Überblick** an: Jede Kachel fasst einen Bereich zusammen, ein Tipp öffnet ihn.",
+       "Ändere testweise eine Zahl, zum Beispiel eine Menge unter **Erlöse**, und sieh, wie sich der Kontostand ändert.",
+       "Wirf einen Blick in **Auswertung**, **Gewinn- und Verlustrechnung** und **Liquiditätsplan**."
+      ],
+      "gut": [
+       "Der Musterplan ist ein normaler Plan: Du kannst ihn ändern, duplizieren oder löschen.",
+       "Mit dem Schalter **„Demo-Modus“** unten auf der Startseite probierst du die App ganz ohne Speichern aus.",
+       "Ein farbiges Schild oben rechts zeigt, in welchem Modus du gerade arbeitest (Test, Demo, Gratis)."
+      ]
+     },
+     "en": {
+      "titel": "Try the sample plan",
+      "meta": [
+       "**Where:** start page “My plans”",
+       "**Time:** about 5 minutes",
+       "**You need:** nothing"
+      ],
+      "ziel": "You load a fully completed example plan and see what the app does with the numbers before you enter your own.",
+      "schritte": [
+       "On the start page **“My plans”**, tap **“Load sample data to try it out”**.",
+       "Open the new sample plan **“Hanseatic Consulting GmbH”** with one tap.",
+       "Look at the **Overview**: each tile summarises one area, a tap opens it.",
+       "Change a number as a test, for example a quantity under **Revenues**, and watch the account balance change.",
+       "Take a look at **Analysis**, the **Profit and loss statement** and the **Liquidity plan**."
+      ],
+      "gut": [
+       "The sample plan is a normal plan: you can change, duplicate or delete it.",
+       "With the **“Demo mode”** switch at the bottom of the start page you can try the app without saving anything.",
+       "A coloured badge at the top right shows which mode you are working in (trial, demo, free)."
+      ]
+     }
+    },
+    {
+     "key": "plan-anlegen",
+     "slug": "new-plan",
+     "kurz": {
+      "de": "Name, Rechtsform, Start und Laufzeit",
+      "en": "Name, legal form, start and term"
+     },
+     "video": false,
+     "de": {
+      "titel": "Eigenen Plan anlegen",
+      "meta": [
+       "**Wo:** Startseite › Neuer Plan",
+       "**Dauer:** ca. 2 Minuten",
+       "**Du brauchst:** Name, Startmonat, Rechtsform"
+      ],
+      "ziel": "Du richtest deinen eigenen Plan mit den Grunddaten ein. Danach füllst du ihn Bereich für Bereich aus.",
+      "schritte": [
+       "Tippe auf der Startseite auf **„Neuer Plan“**.",
+       "Trage unter **Unternehmen** den Namen ein und wähle **Startmonat** und **Startjahr**.",
+       "Wähle die **Laufzeit** (voreingestellt 5 Jahre) und die **Rechtsform**: Einzelunternehmen bzw. Personengesellschaft oder Kapitalgesellschaft (GmbH, UG).",
+       "Lege fest, ob du **umsatzsteuerpflichtig** bist. Aus bedeutet Kleinunternehmer-Regelung.",
+       "Tippe auf **„Plan anlegen“**. Der Plan öffnet sich mit dem Überblick."
+      ],
+      "gut": [
+       "Alle Grunddaten kannst du später unter **Eingaben › Unternehmen und Steuern** ändern, auch den Start.",
+       "Die Laufzeit lässt sich später auf bis zu 14 Jahre verlängern oder auf mindestens 4 Jahre kürzen.",
+       "Fülle die Eingaben am besten in der Reihenfolge der Liste aus: von Unternehmen bis Persönliche Kosten."
+      ]
+     },
+     "en": {
+      "titel": "Create your own plan",
+      "meta": [
+       "**Where:** start page › New plan",
+       "**Time:** about 2 minutes",
+       "**You need:** name, start month, legal form"
+      ],
+      "ziel": "You set up your own plan with the basic data. Then you fill it in area by area.",
+      "schritte": [
+       "On the start page, tap **“New plan”**.",
+       "Enter the name under **Company** and choose the **start month** and **start year**.",
+       "Choose the **term** (5 years by default) and the **legal form**: sole proprietorship or partnership, or corporation (GmbH, UG).",
+       "Decide whether you are **liable for VAT**. Off means the small business scheme.",
+       "Tap **“Create plan”**. The plan opens with the overview."
+      ],
+      "gut": [
+       "You can change all basic data later under **Inputs › Company and taxes**, including the start.",
+       "The term can later be extended to up to 14 years or shortened to at least 4 years.",
+       "Fill in the inputs in the order of the list: from Company to Personal costs."
+      ]
+     }
+    },
+    {
+     "key": "sichern",
+     "slug": "backup",
+     "kurz": {
+      "de": "Als Datei speichern, auf anderem Gerät öffnen",
+      "en": "Save as a file, open on another device"
+     },
+     "video": false,
+     "de": {
+      "titel": "Plan sichern und mitnehmen",
+      "meta": [
+       "**Wo:** Startseite › Menü ⋮ am Plan",
+       "**Dauer:** ca. 1 Minute",
+       "**Du brauchst:** einen Speicherort, z. B. Cloud-Ordner"
+      ],
+      "ziel": "Du sicherst deinen Plan als Datei. So geht nichts verloren, und du kannst ihn auf einem anderen Gerät öffnen oder weitergeben.",
+      "schritte": [
+       "Tippe auf der Startseite am Plan auf das Menü **⋮** und wähle **„Als Datei sichern“**. Im geöffneten Plan geht das auch über **„Plan sichern“** im Überblick.",
+       "Wähle einen Speicherort, zum Beispiel einen Cloud-Ordner, einen USB-Stick oder deine E-Mail. Am Handy öffnet sich dafür das Teilen-Menü.",
+       "Die Datei heißt **„Planname - Datum-Uhrzeit.json“**.",
+       "Auf dem anderen Gerät tippst du unter „Meine Pläne“ auf **„Plan aus Datei laden“** und wählst die Datei.",
+       "Gibt es den Plan dort schon, wählst du **„Ersetzen“** oder **„Als Kopie anlegen“**."
+      ],
+      "gut": [
+       "Pläne liegen nur auf dem Gerät, auf dem du sie angelegt hast. Sichere wichtige Pläne regelmäßig.",
+       "Die Android-App sichert bewusst nicht automatisch in Google Drive. Deine Daten bleiben auf dem Gerät.",
+       "So gibst du einen Plan auch an deine Beratung oder Steuerberatung weiter."
+      ]
+     },
+     "en": {
+      "titel": "Back up your plan and take it with you",
+      "meta": [
+       "**Where:** start page › menu ⋮ on the plan",
+       "**Time:** about 1 minute",
+       "**You need:** a storage location, e.g. a cloud folder"
+      ],
+      "ziel": "You save your plan as a file. Nothing gets lost, and you can open it on another device or pass it on.",
+      "schritte": [
+       "On the start page, tap the menu **⋮** on the plan and choose **“Save as file”**. In an open plan you can also use **“Back up plan”** in the overview.",
+       "Choose a location, for example a cloud folder, a USB stick or your e-mail. On a phone the share menu opens for this.",
+       "The file is named **“plan name - date-time.json”**.",
+       "On the other device, tap **“Load plan from file”** under “My plans” and choose the file.",
+       "If the plan already exists there, choose **“Replace”** or **“Add as copy”**."
+      ],
+      "gut": [
+       "Plans are stored only on the device where you created them. Back up important plans regularly.",
+       "The Android app deliberately does not back up to Google Drive automatically. Your data stays on the device.",
+       "This is also how you pass a plan on to your adviser or tax adviser."
+      ]
+     }
+    },
+    {
+     "key": "ausfuellhilfe",
+     "slug": "input-template",
+     "kurz": {
+      "de": "Zahlen in Excel sammeln und einlesen",
+      "en": "Collect figures in Excel and import them"
+     },
+     "video": false,
+     "de": {
+      "titel": "Mit der Excel-Ausfüll-Hilfe starten",
+      "meta": [
+       "**Wo:** Startseite › Excel-Ausfüll-Hilfe – alternative Planeingabe",
+       "**Dauer:** je nach Zahlen 30 bis 60 Minuten",
+       "**Du brauchst:** Excel, LibreOffice, Google Tabellen oder Numbers"
+      ],
+      "ziel": "Du sammelst deine Zahlen in Ruhe in einer Tabelle und liest sie danach als neuen Plan in die App ein.",
+      "schritte": [
+       "Klappe auf der Startseite den Bereich **„Excel-Ausfüll-Hilfe – alternative Planeingabe“** auf und tippe auf **„Leere Ausfüll-Hilfe speichern“**.",
+       "Öffne die Datei und fülle die **gelben Felder** aus: Unternehmen, Erträge, Wareneinsatz, Kosten und Investitionen.",
+       "In den ersten vier Planjahren trägst du Monatswerte ein, ab dem fünften Jahr Jahreswerte. Du trägst nur ein, was sich ändert, den Rest belegt die Mappe vor.",
+       "Speichere die Datei als **Excel-Arbeitsmappe (.xlsx)**.",
+       "Tippe auf **„Ausgefüllte Datei als neuen Plan einlesen“**. Die App legt den Plan an und rechnet Steuern, Abschreibungen und Liquidität."
+      ],
+      "gut": [
+       "Darlehen, Fördermittel, Zahlungsziele und persönliche Kosten trägst du nach dem Einlesen in der App ein.",
+       "Einen bestehenden Plan bearbeitest du über **Export › Ausfüll-Hilfe erstellen** und **„Ausgefüllte Datei übernehmen“**. Die App legt vorher eine Sicherheitskopie an.",
+       "Die Ausfüll-Hilfe gehört zur Vollversion und steht auch in der Testzeit zur Verfügung."
+      ]
+     },
+     "en": {
+      "titel": "Start with the Excel input template",
+      "meta": [
+       "**Where:** start page › Excel input template – alternative plan entry",
+       "**Time:** 30 to 60 minutes, depending on your figures",
+       "**You need:** Excel, LibreOffice, Google Sheets or Numbers"
+      ],
+      "ziel": "You collect your figures in a spreadsheet at your own pace and then import them into the app as a new plan.",
+      "schritte": [
+       "On the start page, expand **“Excel input template – alternative plan entry”** and tap **“Save empty input template”**.",
+       "Open the file and fill in the **yellow fields**: company, income, cost of sales, costs and investments.",
+       "For the first four plan years you enter monthly values, from the fifth year annual values. You only enter what changes; the template pre-fills the rest.",
+       "Save the file as an **Excel workbook (.xlsx)**.",
+       "Tap **“Import completed file as a new plan”**. The app creates the plan and calculates taxes, depreciation and liquidity."
+      ],
+      "gut": [
+       "Loans, grants, payment terms and personal costs are entered in the app after the import.",
+       "To edit an existing plan, use the input template on the **Export** page and **“Import completed file”**. The app makes a backup copy first.",
+       "The input template is part of the full version and is also available during the trial period."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titel": {
+    "de": "Eingeben",
+    "en": "Entering data"
+   },
+   "themen": [
+    {
+     "key": "umsatz",
+     "slug": "revenue",
+     "kurz": {
+      "de": "Menge, Preis, Start und Saison",
+      "en": "Quantity, price, start and season"
+     },
+     "video": false,
+     "de": {
+      "titel": "Umsatz eingeben",
+      "meta": [
+       "**Wo:** Eingaben › Erlöse",
+       "**Dauer:** ca. 5 Minuten je Produkt",
+       "**Du brauchst:** Menge und Nettopreis je Monat"
+      ],
+      "ziel": "Du trägst deine Produkte oder Leistungen mit Menge und Preis ein. Daraus berechnet die App Umsatz, Umsatzsteuer und Zahlungseingänge.",
+      "schritte": [
+       "Öffne am PC links unter **Eingaben** die Seite **Erlöse**. Am Handy tippst du unten auf **Eingaben** und dann auf **Erlöse**.",
+       "Tippe auf **„Position hinzufügen“** und gib eine Bezeichnung ein, zum Beispiel „Beratungstag“.",
+       "Trage **Menge je Monat**, **Nettopreis** und den Umsatzsteuersatz ein und wähle den Monat, **ab** dem die Werte gelten.",
+       "Steigen Preise jedes Jahr, trage unter **„Steigerung pro Jahr“** einen Prozentsatz ein.",
+       "Ändert sich die Menge im Jahr, tippe auf **„Monatswerte einzeln bearbeiten“**. Dann tippst du auf **„Übernehmen“**."
+      ],
+      "gut": [
+       "Ein Wert gilt ab dem gewählten Monat bis zum Planende, bis du ab einem späteren Monat einen neuen einträgst.",
+       "Für Saisongeschäfte gibt es den Schalter **„Saisonaler Verlauf“**.",
+       "Verkaufst du über Vertriebspartner, trägst du im Feld **„Provision“** deren Prozentsatz ein."
+      ]
+     },
+     "en": {
+      "titel": "Enter revenue",
+      "meta": [
+       "**Where:** Inputs › Revenues",
+       "**Time:** about 5 minutes per product",
+       "**You need:** quantity and net price per month"
+      ],
+      "ziel": "You enter your products or services with quantity and price. From this the app calculates revenue, VAT and incoming payments.",
+      "schritte": [
+       "On a PC, open **Revenues** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Revenues**.",
+       "Tap **“Add item”** and enter a name, for example “Consulting day”.",
+       "Enter the **quantity per month**, the **net price** and the VAT rate, and choose the month **from** which the values apply.",
+       "If prices rise every year, enter a percentage under **“Increase per year”**.",
+       "If the quantity changes during the year, tap **“Edit monthly values individually”**. Then tap **“Apply”**."
+      ],
+      "gut": [
+       "A value applies from the chosen month to the end of the plan, until you enter a new one from a later month.",
+       "For seasonal business there is the **“Seasonal pattern”** switch.",
+       "If you sell through sales partners, enter their percentage in the **“Commission”** field."
+      ]
+     }
+    },
+    {
+     "key": "kosten",
+     "slug": "costs",
+     "kurz": {
+      "de": "Wareneinsatz und betriebliche Kosten",
+      "en": "Cost of sales and operating costs"
+     },
+     "video": false,
+     "de": {
+      "titel": "Kosten eingeben",
+      "meta": [
+       "**Wo:** Eingaben › Wareneinsatz und Betriebliche Kosten",
+       "**Dauer:** ca. 10 Minuten",
+       "**Du brauchst:** Miete, Versicherungen, Einkaufspreise"
+      ],
+      "ziel": "Du trägst ein, was du für Waren, Fremdleistungen und den laufenden Betrieb ausgibst, von der Miete bis zur Werbung.",
+      "schritte": [
+       "Öffne am PC links unter **Eingaben** die Seite **Wareneinsatz**. Am Handy tippst du unten auf **Eingaben** und dann auf **Wareneinsatz**. Dort erfasst du Einkauf und Fremdleistungen mit Menge und Nettopreis.",
+       "Wechsle zu **Betriebliche Kosten**. Die Kosten sind nach Gruppen geordnet, zum Beispiel Raumkosten oder Fahrzeugkosten.",
+       "Tippe in der passenden Gruppe auf **„Position hinzufügen“** und wähle eine vorgeschlagene Kostenart oder eine eigene Position.",
+       "Trage den **Nettobetrag je Monat** und den Startmonat ein. Die Vorsteuer rechnet die App selbst.",
+       "Zahlst du später, wähle ein **Zahlungsziel**. Tippe dann auf **„Übernehmen“**."
+      ],
+      "gut": [
+       "Zu jeder vorgeschlagenen Kostenart gibt es eine kurze Erklärung, was dazugehört.",
+       "Mit **„In Unterpositionen aufteilen“** teilst du eine Kostenart auf, etwa die Miete für zwei Standorte.",
+       "Das Zahlungsziel verschiebt nur die Zahlung im Liquiditätsplan, die GuV bleibt gleich."
+      ]
+     },
+     "en": {
+      "titel": "Enter costs",
+      "meta": [
+       "**Where:** Inputs › Cost of sales and Operating costs",
+       "**Time:** about 10 minutes",
+       "**You need:** rent, insurance, purchase prices"
+      ],
+      "ziel": "You enter what you spend on goods, third-party services and day-to-day operations, from rent to advertising.",
+      "schritte": [
+       "On a PC, open **Cost of sales** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Cost of sales**. There you enter purchases and third-party services with quantity and net price.",
+       "Switch to **Operating costs**. The costs are sorted into groups, for example premises or vehicles.",
+       "In the right group, tap **“Add item”** and choose a suggested cost type or your own item.",
+       "Enter the **net amount per month** and the start month. The app calculates the input tax itself.",
+       "If you pay later, choose a **payment term**. Then tap **“Apply”**."
+      ],
+      "gut": [
+       "Each suggested cost type has a short explanation of what belongs to it.",
+       "With **“Split into sub-items”** you divide a cost type, for example rent for two locations.",
+       "The payment term only moves the payment in the liquidity plan; the P&L stays the same."
+      ]
+     }
+    },
+    {
+     "key": "personal",
+     "slug": "staff",
+     "kurz": {
+      "de": "Gehalt, Start, Nebenkosten",
+      "en": "Salary, start, social security"
+     },
+     "video": false,
+     "de": {
+      "titel": "Personal eingeben",
+      "meta": [
+       "**Wo:** Eingaben › Personal",
+       "**Dauer:** ca. 2 Minuten je Stelle",
+       "**Du brauchst:** Bruttogehalt und Startmonat"
+      ],
+      "ziel": "Du planst deine Mitarbeitenden mit Gehalt und Startmonat. Die Arbeitgeberanteile zur Sozialversicherung rechnet die App dazu.",
+      "schritte": [
+       "Öffne am PC links unter **Eingaben** die Seite **Personal**. Am Handy tippst du unten auf **Eingaben** und dann auf **Personal**.",
+       "Tippe auf **„Position hinzufügen“** und gib der Stelle eine Bezeichnung, zum Beispiel „Vertriebsmitarbeiter“.",
+       "Trage die **Anzahl** und das **Bruttogehalt** je Person und Monat ein.",
+       "Prüfe den Satz der **Sozialabgaben** des Arbeitgebers in Prozent.",
+       "Wähle den Monat, **ab** dem die Stelle besetzt ist, und tippe auf **„Übernehmen“**."
+      ],
+      "gut": [
+       "Gehaltserhöhungen planst du mit **„Steigerung pro Jahr“**. Sie greifen jeweils im Januar.",
+       "Kommt später eine weitere Person dazu, erhöhe die Anzahl über **„Monatswerte einzeln bearbeiten“** ab dem neuen Monat.",
+       "Dein eigener Lebensunterhalt als Einzelunternehmer gehört nicht hierher, sondern unter **Persönliche Kosten**."
+      ]
+     },
+     "en": {
+      "titel": "Enter staff",
+      "meta": [
+       "**Where:** Inputs › Staff",
+       "**Time:** about 2 minutes per position",
+       "**You need:** gross salary and start month"
+      ],
+      "ziel": "You plan your employees with salary and start month. The app adds the employer's social security contributions.",
+      "schritte": [
+       "On a PC, open **Staff** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Staff**.",
+       "Tap **“Add item”** and give the position a name, for example “Sales representative”.",
+       "Enter the **number** of people and the **gross salary** per person and month.",
+       "Check the employer's **social security contributions** rate in percent.",
+       "Choose the month **from** which the position is filled and tap **“Apply”**."
+      ],
+      "gut": [
+       "Plan pay rises with **“Increase per year”**. They take effect each January.",
+       "If another person joins later, increase the number from the new month with **“Edit monthly values individually”**.",
+       "Your own living costs as a sole proprietor do not belong here but under **Personal costs**."
+      ]
+     }
+    },
+    {
+     "key": "investition",
+     "slug": "investment",
+     "kurz": {
+      "de": "Kaufpreis, Nutzungsdauer, Abschreibung",
+      "en": "Purchase price, useful life, depreciation"
+     },
+     "video": false,
+     "de": {
+      "titel": "Investition einplanen",
+      "meta": [
+       "**Wo:** Eingaben › Investitionen",
+       "**Dauer:** ca. 2 Minuten je Anschaffung",
+       "**Du brauchst:** Nettopreis und Kaufmonat"
+      ],
+      "ziel": "Du planst Anschaffungen wie Computer, Maschinen oder ein Fahrzeug. Die App rechnet daraus die Abschreibung und die Zahlung.",
+      "schritte": [
+       "Öffne am PC links unter **Eingaben** die Seite **Investitionen**. Am Handy tippst du unten auf **Eingaben** und dann auf **Investitionen**.",
+       "Tippe auf **„Investition hinzufügen“** und gib eine Bezeichnung ein.",
+       "Wähle den **Kaufmonat** und trage den **Nettopreis** ein.",
+       "Wähle die **Nutzungsdauer** in Jahren. **„Übliche Nutzungsdauer wählen“** schlägt Werte nach den amtlichen AfA-Tabellen vor.",
+       "Wähle bei Bedarf ein Zahlungsziel und tippe auf **„Übernehmen“**."
+      ],
+      "gut": [
+       "Anschaffungen bis 800 € netto kann der Schalter **„Geringwertiges Wirtschaftsgut (GWG)“** im Kaufmonat voll abschreiben.",
+       "Die Abschreibung läuft monatsgenau ab dem Kaufmonat, linear über die Nutzungsdauer.",
+       "Die Vorsteuer bekommst du über die Umsatzsteuer-Voranmeldung zurück. Das zeigt der Liquiditätsplan."
+      ]
+     },
+     "en": {
+      "titel": "Plan an investment",
+      "meta": [
+       "**Where:** Inputs › Investments",
+       "**Time:** about 2 minutes per purchase",
+       "**You need:** net price and month of purchase"
+      ],
+      "ziel": "You plan purchases such as computers, machines or a vehicle. The app calculates depreciation and payment.",
+      "schritte": [
+       "On a PC, open **Investments** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Investments**.",
+       "Tap **“Add investment”** and enter a name.",
+       "Choose the **month of purchase** and enter the **net price**.",
+       "Choose the **useful life** in years. **“Choose a typical useful life”** suggests values from the official German depreciation tables.",
+       "Choose a payment term if needed and tap **“Apply”**."
+      ],
+      "gut": [
+       "Purchases up to €800 net can be written off in full in the month of purchase with the **“Low-value asset”** switch.",
+       "Depreciation runs month by month from the month of purchase, straight-line over the useful life.",
+       "You get the input tax back through the VAT return. The liquidity plan shows this."
+      ]
+     }
+    },
+    {
+     "key": "kredit",
+     "slug": "loan",
+     "kurz": {
+      "de": "Ratendarlehen oder Annuitätendarlehen",
+      "en": "Instalment loan or annuity loan"
+     },
+     "video": true,
+     "de": {
+      "titel": "Kredit einplanen",
+      "meta": [
+       "**Wo:** Eingaben › Finanzierung",
+       "**Dauer:** ca. 3 Minuten",
+       "**Du brauchst:** das Angebot deiner Bank"
+      ],
+      "ziel": "Du trägst deinen Bankkredit ein. Die App rechnet Raten, Zinsen und Tilgung aus und übernimmt alles in GuV und Liquiditätsplan.",
+      "schritte": [
+       "Öffne am PC links unter **Eingaben** die Seite **Finanzierung**. Am Handy tippst du unten auf **Eingaben** und dann auf **Finanzierung**.",
+       "Wähle die Art des Kredits und tippe dort auf **„Darlehen hinzufügen“**. **Ratendarlehen** = gleiche Tilgung, die Rate sinkt. **Annuitätendarlehen** = gleiche Rate über die ganze Laufzeit.",
+       "Trage **Betrag**, **Zinssatz**, den Monat der **Auszahlung** und der **ersten Rate** ein und wähle monatlich, vierteljährlich oder jährlich.",
+       "Nur beim Annuitätendarlehen: Unter **„Rate berechnen aus“** wählst du die anfängliche Tilgung, eine feste Rate oder die gewünschte Laufzeit.",
+       "Vergleiche die Box **„Darlehen im Überblick“** mit dem Angebot der Bank und tippe auf **„Übernehmen“**."
+      ],
+      "gut": [
+       "Liegt die erste Rate einige Monate nach der Auszahlung, zahlst du bis dahin nur Zinsen (tilgungsfreie Zeit).",
+       "Kleine Abweichungen zum Tilgungsplan der Bank sind normal, weil Banken unterschiedlich runden.",
+       "Jedes Feld hat ein **ⓘ** mit ausführlicher Erklärung."
+      ]
+     },
+     "en": {
+      "titel": "Plan a loan",
+      "meta": [
+       "**Where:** Inputs › Financing",
+       "**Time:** about 3 minutes",
+       "**You need:** your bank's offer"
+      ],
+      "ziel": "You enter your bank loan. The app calculates instalments, interest and repayment and carries everything into the P&L and the liquidity plan.",
+      "schritte": [
+       "On a PC, open **Financing** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Financing**.",
+       "Choose the type of loan and tap **“Add loan”** there. **Instalment loan** = equal repayments, the instalment falls. **Annuity loan** = the same instalment over the whole term.",
+       "Enter the **amount**, the **interest rate**, the month of **disbursement** and of the **first instalment**, and choose monthly, quarterly or yearly.",
+       "Annuity loan only: under **“Calculate instalment from”** choose the initial repayment, a fixed instalment or the desired term.",
+       "Compare the **“Loan at a glance”** box with the bank's offer and tap **“Apply”**."
+      ],
+      "gut": [
+       "If the first instalment is a few months after disbursement, you only pay interest until then (repayment-free period).",
+       "Small differences from the bank's repayment schedule are normal because banks round differently.",
+       "Every field has an **ⓘ** with a detailed explanation."
+      ]
+     }
+    },
+    {
+     "key": "gruendungszuschuss",
+     "slug": "start-up-grant",
+     "kurz": {
+      "de": "ALG-1-Zuschuss in 2 Minuten",
+      "en": "German grant from unemployment benefit in 2 minutes"
+     },
+     "video": false,
+     "de": {
+      "titel": "Gründungszuschuss berechnen",
+      "meta": [
+       "**Wo:** Eingaben › Finanzierung",
+       "**Dauer:** ca. 2 Minuten",
+       "**Du brauchst:** dein monatliches Arbeitslosengeld"
+      ],
+      "ziel": "Du rechnest den Gründungszuschuss der Agentur für Arbeit in deinen Plan ein und zeigst, dass dein Unternehmen deinen Lebensunterhalt trägt.",
+      "schritte": [
+       "Trage unter **Eingaben › Persönliche Kosten** deine privaten Ausgaben ein und schalte **„Persönliche Kosten in die Liquiditätsplanung übernehmen“** ein.",
+       "Öffne am PC links unter **Eingaben** die Seite **Finanzierung**. Am Handy tippst du unten auf **Eingaben** und dann auf **Finanzierung**.",
+       "Tippe auf **„Gründungszuschuss berechnen“**, gib dein **monatliches Arbeitslosengeld** und den **ersten Fördermonat** ein.",
+       "Wähle, ob du die **zweite Phase** (9 Monate mit 300 €) einplanst, und tippe auf **„Übernehmen“**.",
+       "Prüfe unter **Auswertung** die **Gegenrechnung ohne Gründungszuschuss** und die **Tragfähigkeit**."
+      ],
+      "gut": [
+       "Den Rechner gibt es für Einzelunternehmen und Personengesellschaften.",
+       "Weicht dein Bescheid ab, trage den Betrag unter **„Phase 1 je Monat laut Bescheid“** ein.",
+       "Unter **Export** erstellt **„PDF für die fachkundige Stelle“** die passende Kurzfassung für deinen Antrag."
+      ]
+     },
+     "en": {
+      "titel": "Calculate the start-up grant",
+      "meta": [
+       "**Where:** Inputs › Financing",
+       "**Time:** about 2 minutes",
+       "**You need:** your monthly unemployment benefit"
+      ],
+      "ziel": "You include the German start-up grant (Gründungszuschuss) from the employment agency in your plan and show that your business covers your living costs.",
+      "schritte": [
+       "Enter your private expenses under **Inputs › Personal costs** and switch on **“Include personal costs in the liquidity plan”**.",
+       "On a PC, open **Financing** under **Inputs** on the left. On a phone, tap **Inputs** at the bottom and then **Financing**.",
+       "Tap **“Calculate start-up grant”** and enter your **monthly unemployment benefit** and the **first month of funding**.",
+       "Choose whether to plan the **second phase** (9 months of €300) and tap **“Apply”**.",
+       "Under **Analysis**, check the **cross-check without the start-up grant** and the **viability**."
+      ],
+      "gut": [
+       "The calculator is available for sole proprietorships and partnerships.",
+       "If your notice differs, enter the amount under **“Phase 1 per month as per notice”**.",
+       "Under **Export**, **“PDF for the expert body”** creates the matching short version for your application."
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "titel": {
+    "de": "Auswerten und weitergeben",
+    "en": "Analysing and sharing"
+   },
+   "themen": [
+    {
+     "key": "traegt-sich",
+     "slug": "viability",
+     "kurz": {
+      "de": "Überblick, Kennzahlen, Plausibilitätsprüfung",
+      "en": "Overview, key figures, plausibility check"
+     },
+     "video": false,
+     "de": {
+      "titel": "Trägt sich mein Plan?",
+      "meta": [
+       "**Wo:** Auswertung › Übersicht",
+       "**Dauer:** ca. 5 Minuten",
+       "**Du brauchst:** einen ausgefüllten Plan"
+      ],
+      "ziel": "Du prüfst auf einen Blick, ob dein Plan aufgeht: Bleibt das Konto im Plus, und welche Hinweise gibt die App?",
+      "schritte": [
+       "Öffne am PC links unter **Auswertung** die **Übersicht**. Am Handy tippst du unten auf **Auswertung**.",
+       "Lies die Zeile ganz oben: Bleibt der **Kontostand** in allen Monaten positiv?",
+       "Geh die Hinweise der **Plausibilitätsprüfung** durch. Was du geprüft hast, markierst du mit dem Häkchen.",
+       "Sieh dir **Break-even**, **Eckwerte je Jahr** und die **Kennzahlen** an, etwa die Kapitaldienstdeckung (DSCR).",
+       "Vergleiche unter **Kapitalbedarf**, ob deine Finanzierung den Bedarf der Anlaufphase deckt."
+      ],
+      "gut": [
+       "Die Hinweise sind keine Fehler. Sie zeigen nur, was du dir ansehen solltest.",
+       "Einzelunternehmen sehen unter **Tragfähigkeit**, ab wann der Betrieb ihren Lebensunterhalt deckt.",
+       "Die Kachel **Plausibilitätsprüfung** im Überblick zeigt die Zahl der offenen Hinweise."
+      ]
+     },
+     "en": {
+      "titel": "Does my plan work?",
+      "meta": [
+       "**Where:** Analysis › Overview",
+       "**Time:** about 5 minutes",
+       "**You need:** a completed plan"
+      ],
+      "ziel": "You check at a glance whether your plan works: does the account stay positive, and what does the app point out?",
+      "schritte": [
+       "On a PC, open the **Overview** under **Analysis** on the left. On a phone, tap **Analysis** at the bottom.",
+       "Read the line at the very top: does the **account balance** stay positive in every month?",
+       "Go through the notes of the **plausibility check**. Mark what you have checked with the tick.",
+       "Look at the **break-even**, the key values per year and the **key figures**, for example the debt service coverage ratio (DSCR).",
+       "Under **Capital requirement**, compare whether your financing covers the needs of the start-up phase."
+      ],
+      "gut": [
+       "The notes are not errors. They only show what you should look at.",
+       "Sole proprietors see under **Viability** from when the business covers their living costs.",
+       "The **Plausibility check** tile in the overview shows the number of open notes."
+      ]
+     }
+    },
+    {
+     "key": "liquiditaetsluecke",
+     "slug": "liquidity-gap",
+     "kurz": {
+      "de": "Wann das Konto ins Minus rutscht und was hilft",
+      "en": "When the account goes negative and what helps"
+     },
+     "video": false,
+     "de": {
+      "titel": "Liquiditätslücke schließen",
+      "meta": [
+       "**Wo:** Auswertung › Liquiditätsplan",
+       "**Dauer:** ca. 10 Minuten",
+       "**Du brauchst:** einen ausgefüllten Plan"
+      ],
+      "ziel": "Du findest den Monat, in dem dein Konto ins Minus rutscht, und schließt die Lücke, bevor die Bank danach fragt.",
+      "schritte": [
+       "Öffne am PC links unter **Auswertung** die Seite **Liquiditätsplan**. Am Handy tippst du unten auf **Auswertung** und dann auf **Liquiditätsplan**.",
+       "Wähle oben **Monate** und such in der Zeile **„Kumulierte Über-/Unterdeckung“** den ersten negativen Kontostand.",
+       "Sieh nach, was in diesem Monat fließt: oft Investitionen, Steuern oder späte Zahlungseingänge.",
+       "Schließe die Lücke unter **Eingaben › Finanzierung** mit mehr **Eigenmitteln** oder einem **Darlehen**, oder verschiebe Kosten nach hinten.",
+       "Prüfe erneut, ob der Kontostand jetzt in allen Monaten positiv bleibt."
+      ],
+      "gut": [
+       "Die Auswertung zeigt ganz oben, ob und wie tief der Kontostand negativ wird.",
+       "Unter **Planungsszenarien › „Was wäre wenn?“** siehst du sofort, wie viel Reserve du brauchst, wenn Kunden später zahlen.",
+       "Eine **Liquiditätsreserve** unter Finanzierung sorgt dafür, dass die App schon vor dem Minus warnt."
+      ]
+     },
+     "en": {
+      "titel": "Close a liquidity gap",
+      "meta": [
+       "**Where:** Analysis › Liquidity plan",
+       "**Time:** about 10 minutes",
+       "**You need:** a completed plan"
+      ],
+      "ziel": "You find the month in which your account goes negative and close the gap before the bank asks about it.",
+      "schritte": [
+       "On a PC, open **Liquidity plan** under **Analysis** on the left. On a phone, tap **Analysis** at the bottom and then **Liquidity plan**.",
+       "Choose **Months** at the top and look for the first negative balance in the line **“Cumulative surplus/shortfall”**.",
+       "Check what flows in that month: often investments, taxes or late incoming payments.",
+       "Close the gap under **Inputs › Financing** with more **equity** or a **loan**, or move costs to later.",
+       "Check again whether the account balance now stays positive in every month."
+      ],
+      "gut": [
+       "The analysis shows at the very top whether and how far the account balance becomes negative.",
+       "Under **Planning scenarios › “What if?”** you immediately see how much reserve you need if customers pay later.",
+       "A **liquidity reserve** under Financing makes the app warn you before the balance turns negative."
+      ]
+     }
+    },
+    {
+     "key": "szenarien",
+     "slug": "scenarios",
+     "kurz": {
+      "de": "Worst, Base, Best Case und „Was wäre wenn?“",
+      "en": "Worst, base, best case and “What if?”"
+     },
+     "video": false,
+     "de": {
+      "titel": "Szenarien vergleichen",
+      "meta": [
+       "**Wo:** Auswertung › Planungsszenarien",
+       "**Dauer:** ca. 5 Minuten",
+       "**Du brauchst:** einen ausgefüllten Plan"
+      ],
+      "ziel": "Du siehst, was passiert, wenn es schlechter oder besser läuft als geplant, und wie viel Reserve dein Plan braucht.",
+      "schritte": [
+       "Öffne am PC links unter **Auswertung** die Seite **Planungsszenarien**. Am Handy tippst du unten auf **Auswertung** und dann auf **Planungsszenarien**.",
+       "Vergleiche die drei Linien im Kontostand: **Worst Case** (rot), **Base Case** (blau, dein Plan) und **Best Case** (türkis).",
+       "Passe unter **Annahmen** an, um wie viel Prozent die Szenarien abweichen. Ein Tipp auf eine Zeile ändert die Werte.",
+       "Probiere unter **„Was wäre wenn?“** die Schieberegler aus, zum Beispiel 10 % weniger Umsatz oder Kunden, die 2 Monate später zahlen.",
+       "Erstelle mit **„Planungsszenarien als PDF“** eine eigene Auswertung für Bank oder Investoren."
+      ],
+      "gut": [
+       "Dein Plan bleibt dabei unverändert. **„Regler zurücksetzen“** stellt alles auf null.",
+       "Mit **„Szenariorechnung aktiv“** zeigen Überblick, Auswertung und PDF die Zahlen des Szenarios. Eine orange Leiste erinnert daran.",
+       "Bleibt der Kontostand auch im Worst Case positiv, ist dein Plan gut abgesichert."
+      ]
+     },
+     "en": {
+      "titel": "Compare scenarios",
+      "meta": [
+       "**Where:** Analysis › Planning scenarios",
+       "**Time:** about 5 minutes",
+       "**You need:** a completed plan"
+      ],
+      "ziel": "You see what happens if things go worse or better than planned, and how much reserve your plan needs.",
+      "schritte": [
+       "On a PC, open **Planning scenarios** under **Analysis** on the left. On a phone, tap **Analysis** at the bottom and then **Planning scenarios**.",
+       "Compare the three lines of the account balance: **worst case** (red), **base case** (blue, your plan) and **best case** (turquoise).",
+       "Under **Assumptions**, adjust by what percentage the scenarios differ. A tap on a row changes the values.",
+       "Try the sliders under **“What if?”**, for example 10% less revenue or customers paying 2 months later.",
+       "Create a separate report for the bank or investors with **“Planning scenarios as PDF”**."
+      ],
+      "gut": [
+       "Your plan stays unchanged. **“Reset sliders”** sets everything back to zero.",
+       "With **“Scenario calculation active”** the overview, analysis and PDF show the scenario figures. An orange bar reminds you of it.",
+       "If the account balance stays positive even in the worst case, your plan is well protected."
+      ]
+     }
+    },
+    {
+     "key": "pdf-bank",
+     "slug": "pdf-bank",
+     "kurz": {
+      "de": "Finanzplan im HHR-Design",
+      "en": "Financial plan in the HHR design"
+     },
+     "video": false,
+     "de": {
+      "titel": "PDF für die Bank erstellen",
+      "meta": [
+       "**Wo:** Export › PDF erstellen",
+       "**Dauer:** ca. 2 Minuten",
+       "**Du brauchst:** einen fertigen Plan"
+      ],
+      "ziel": "Du erstellst einen Finanzplan im HHR-Design, den du der Bank, der Förderstelle oder Investoren geben kannst.",
+      "schritte": [
+       "Öffne am PC links ganz unten unter **Export** den Punkt **„PDF erstellen“**. Am Handy tippst du unten auf **Export**.",
+       "Hake an, was hinein soll. Die Vorauswahl passt für die meisten Banken.",
+       "Wähle unter **„Darstellung“** Jahre oder Monate. Monate, wenn die Bank die Liquidität Monat für Monat sehen will.",
+       "Tippe unten auf den Knopf **„PDF erstellen“**. Es öffnet sich eine Vorschau.",
+       "Aus der Vorschau **speicherst, druckst oder teilst** du das PDF. Es entsteht nur auf deinem Gerät."
+      ],
+      "gut": [
+       "Sieh dir vorher unter Auswertung die **Plausibilitätsprüfung** an. Sie findet zum Beispiel eine Liquiditätslücke.",
+       "Schreib unter „Erlöse“ ein paar Sätze in **„Erläuterungen zum Finanzplan“**. Sie erscheinen als eigene Seite nach dem Deckblatt.",
+       "Für den Gründungszuschuss gibt es den eigenen Knopf **„PDF für die fachkundige Stelle“**."
+      ]
+     },
+     "en": {
+      "titel": "Create a PDF for the bank",
+      "meta": [
+       "**Where:** Export › Create PDF",
+       "**Time:** about 2 minutes",
+       "**You need:** a finished plan"
+      ],
+      "ziel": "You create a financial plan in the HHR design that you can give to the bank, a funding body or investors.",
+      "schritte": [
+       "On a PC, open **“Create PDF”** under **Export** at the bottom left. On a phone, tap **Export** at the bottom.",
+       "Tick what should be included. The preselection suits most banks.",
+       "Under **“View”** choose years or months. Months if the bank wants to see liquidity month by month.",
+       "Tap the **“Create PDF”** button at the bottom. A preview opens.",
+       "From the preview you **save, print or share** the PDF. It is created only on your device."
+      ],
+      "gut": [
+       "Check the **plausibility check** under Analysis first. It finds, for example, a liquidity gap.",
+       "Write a few sentences in **“Notes on the financial plan”** under “Revenues”. They appear as a separate page after the cover.",
+       "For the start-up grant there is a separate button, **“PDF for the expert body”**."
+      ]
+     }
+    },
+    {
+     "key": "excel",
+     "slug": "excel",
+     "kurz": {
+      "de": "Plan zum Weiterrechnen ausgeben",
+      "en": "Export the plan for further calculations"
+     },
+     "video": false,
+     "de": {
+      "titel": "Excel-Datei für die Steuerberatung",
+      "meta": [
+       "**Wo:** Export › PDF erstellen",
+       "**Dauer:** ca. 1 Minute",
+       "**Du brauchst:** einen fertigen Plan"
+      ],
+      "ziel": "Du gibst deinen Plan als Excel-Datei aus, zum Weiterrechnen, für die Steuerberatung und für den Plan-Ist-Vergleich.",
+      "schritte": [
+       "Öffne am PC links ganz unten unter **Export** den Punkt **„PDF erstellen“**. Am Handy tippst du unten auf **Export**.",
+       "Wähle mit **„Beträge mit Cent“**, ob die Beträge mit oder ohne Cent erscheinen.",
+       "Tippe auf **„Excel-Datei erstellen“** und wähle, wo die Datei gespeichert wird.",
+       "Öffne die Datei mit Excel, LibreOffice oder Numbers. Sie enthält GuV, Liquidität, Darlehen, Steuern und Kennzahlen je Jahr und Monat.",
+       "Trage im laufenden Jahr auf dem Blatt **„Plan-Ist JJJJ“** deine tatsächlichen Zahlen in die gelben Felder ein."
+      ],
+      "gut": [
+       "Die Blätter sind ohne Kennwort geschützt, damit nichts versehentlich überschrieben wird. Änderbar sind die gelben Felder.",
+       "Summen und Kontostand sind Excel-Formeln. Die Planungsrechnung selbst steht als feste Zahlen in der Datei.",
+       "Der Excel-Export gehört zur Vollversion und steht auch in der Testzeit zur Verfügung."
+      ]
+     },
+     "en": {
+      "titel": "Excel file for your tax adviser",
+      "meta": [
+       "**Where:** Export › Create PDF",
+       "**Time:** about 1 minute",
+       "**You need:** a finished plan"
+      ],
+      "ziel": "You export your plan as an Excel file, for further calculations, for your tax adviser and for comparing plan and actual figures.",
+      "schritte": [
+       "On a PC, open **“Create PDF”** under **Export** at the bottom left. On a phone, tap **Export** at the bottom.",
+       "Use **“Amounts with cents”** to choose whether amounts are shown with or without cents.",
+       "Tap **“Create Excel file”** and choose where to save the file.",
+       "Open the file with Excel, LibreOffice or Numbers. It contains P&L, liquidity, loans, taxes and key figures per year and month.",
+       "During the current year, enter your actual figures in the yellow fields of the **“Plan vs actual YYYY”** sheet."
+      ],
+      "gut": [
+       "The sheets are protected without a password so that nothing is overwritten by mistake. The yellow fields can be changed.",
+       "Totals and account balance are Excel formulas. The planning calculation itself is included as fixed figures.",
+       "The Excel export is part of the full version and is also available during the trial period."
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
